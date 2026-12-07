@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+USB_WATCH.zip

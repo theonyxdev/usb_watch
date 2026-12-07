@@ -1,0 +1,8 @@
+[
+  [{"id":"ACPI\\LAB_KEYBOARD","name":"Встроенная клавиатура (DEMO)","parents":["ACPI\\LAB_KEYBOARD","ACPI\\LAB_PC"],"complete":true}],
+  [{"id":"ACPI\\LAB_KEYBOARD","name":"Встроенная клавиатура (DEMO)","parents":["ACPI\\LAB_KEYBOARD","ACPI\\LAB_PC"],"complete":true},
+   {"id":"HID\\VID_FFFF&PID_FFFF\\DEMO","name":"HID Keyboard Device (DEMO)","parents":["HID\\VID_FFFF&PID_FFFF\\DEMO","USB\\VID_FFFF&PID_FFFF\\DEMO"],"complete":true}],
+  [{"id":"ACPI\\LAB_KEYBOARD","name":"Встроенная клавиатура (DEMO)","parents":["ACPI\\LAB_KEYBOARD","ACPI\\LAB_PC"],"complete":true},
+   {"id":"HID\\VID_FFFF&PID_FFFF\\DEMO","name":"HID Keyboard Device (DEMO)","parents":["HID\\VID_FFFF&PID_FFFF\\DEMO","USB\\VID_FFFF&PID_FFFF\\DEMO"],"complete":true}],
+  [{"id":"ACPI\\LAB_KEYBOARD","name":"Встроенная клавиатура (DEMO)","parents":["ACPI\\LAB_KEYBOARD","ACPI\\LAB_PC"],"complete":true}]
+]
